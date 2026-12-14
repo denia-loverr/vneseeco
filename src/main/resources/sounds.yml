@@ -1,0 +1,22 @@
+# Tên âm thanh Minecraft, để trống để tắt.
+preview: ui.button.click
+custom: ui.button.click
+balance: entity.experience_orb.pickup
+give: entity.experience_orb.pickup
+take: entity.experience_orb.pickup
+set: entity.experience_orb.pickup
+reset: entity.experience_orb.pickup
+pay: entity.experience_orb.pickup
+received: entity.player.levelup
+denied: entity.villager.no
+unknown: entity.villager.no
+invalid: entity.villager.no
+limit: entity.villager.no
+funds: entity.villager.no
+self: entity.villager.no
+player: entity.villager.no
+error: entity.villager.no
+busy: entity.villager.no
+usage-eco: entity.villager.no
+usage-pay: entity.villager.no
+usage-balance: entity.villager.no

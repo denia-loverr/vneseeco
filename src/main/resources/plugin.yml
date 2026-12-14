@@ -1,0 +1,27 @@
+name: vneseeco
+version: '1.0'
+main: vn.eco.Plugin
+api-version: '26.1'
+folia-supported: true
+depend: [Vault]
+softdepend: [PlaceholderAPI, ViaVersion]
+libraries:
+  - ${libraries}
+commands:
+  eco: {}
+  pay: {}
+  balance: {}
+permissions:
+  vneseeco.admin:
+    default: op
+    children:
+      vneseeco.admin.give: true
+      vneseeco.admin.take: true
+      vneseeco.admin.reset: true
+      vneseeco.admin.set: true
+      vneseeco.admin.gui: true
+  vneseeco.admin.gui: {default: op}
+  vneseeco.admin.give: {default: op}
+  vneseeco.admin.take: {default: op}
+  vneseeco.admin.reset: {default: op}
+  vneseeco.admin.set: {default: op}

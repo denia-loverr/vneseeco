@@ -1,0 +1,9 @@
+# sqlite hoặc mysql. Đổi loại không tự chuyển dữ liệu.
+type: sqlite
+mysql:
+  host: localhost
+  port: 3306
+  database: vneseeco
+  username: vneseeco
+  password: ''
+  pool-size: 8
